@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIDEB Select Shop — Vinyl & Cassette</title>
+    <link rel="stylesheet" href="assets/styles/main.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="logo">SIDEB<span>shop</span></div>
+        <nav class="nav-links">
+          <a href="#curation" class="active">셀렉션</a>
+          <a href="#journal">스토리</a>
+          <a href="#detail">하이라이트</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="curation">
+        <article class="hero-card">
+          <div class="badge">바이닐 · 카세트 큐레이션</div>
+          <h1>사운드를 만지는 감각, SIDEB 셀렉샵</h1>
+          <p>
+            빈티지한 질감과 현대적 프로덕션이 만나는 바이닐/카세트 전문 셀렉션.
+            재생감, 컬러 프레싱, 아트워크까지 한눈에 살펴보세요.
+          </p>
+          <div class="tagline">
+            <span>소량 라스 컷</span>
+            <span>아트워크 컬러 매치</span>
+            <span>모노/스테레오 버전</span>
+            <span>해외 인디 레이블 직수입</span>
+          </div>
+        </article>
+        <aside class="hero-visual">
+          <div class="stacked">
+            <div class="info-row">
+              <div>
+                <small>올해의 포맷</small>
+                <strong>투명/마블 바이닐</strong>
+              </div>
+              <span class="badge" id="count-badge">6 아이템</span>
+            </div>
+            <div class="info-row">
+              <div>
+                <small>추천 무드</small>
+                <strong>심야 청취 · 드라이브 · 작업 플로우</strong>
+              </div>
+            </div>
+            <div class="info-row">
+              <div>
+                <small>배송 안내</small>
+                <strong>정온 패키징 · 테이프 장력 체크</strong>
+              </div>
+            </div>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section">
+        <h2>큐레이션 리스트</h2>
+        <p class="subtitle">포맷, 키워드, 가격 순으로 빠르게 정렬하고 탐색하세요.</p>
+        <div class="filter-bar">
+          <button class="filter-pill active" data-filter="all">모두</button>
+          <button class="filter-pill" data-filter="vinyl">바이닐</button>
+          <button class="filter-pill" data-filter="cassette">카세트</button>
+          <input id="search" type="search" placeholder="아티스트나 키워드 검색" />
+          <select id="sort">
+            <option value="default">정렬</option>
+            <option value="price-asc">가격 낮은 순</option>
+            <option value="price-desc">가격 높은 순</option>
+          </select>
+        </div>
+        <div id="product-grid" class="grid" aria-live="polite"></div>
+      </section>
+
+      <section class="section" id="detail">
+        <h2 id="detail-title">Aurora Ridge Special Pressing — Lumen Co.</h2>
+        <p class="subtitle" id="detail-mood">무드: 차가운 새벽, 몰입</p>
+        <p class="subtitle" id="detail-feature">특징: 자개 느낌의 마블 패턴과 넘버링 스티커 포함</p>
+        <div id="detail-body" class="tile"></div>
+      </section>
+
+      <section class="section" id="journal">
+        <h2>운영 노트 & 패키징</h2>
+        <div class="bento">
+          <article class="tile">
+            <h3>컨디션 체크</h3>
+            <p>
+              모든 바이닐은 개봉/무봉을 명시하고, 직전 상태를 검수하여 헤어라인이나 워프 여부를
+              기록합니다. 카세트는 헤드 청소 후 테스트 재생을 거칩니다.
+            </p>
+          </article>
+          <article class="tile">
+            <h3>포장 가이드</h3>
+            <p>
+              코너 보호재와 버블랩, 방습팩을 사용해 충격과 습기를 막습니다. 테이프는 케이스 장력을
+              완화한 뒤 포장하여 변형을 최소화합니다.
+            </p>
+          </article>
+          <article class="tile">
+            <h3>지역 레이블 소개</h3>
+            <p>
+              북유럽 미니멀 테크노, 일본 시티팝, 국내 DIY 레이블 등 소량으로만 풀리는 타이틀을
+              정기적으로 업데이트합니다.
+            </p>
+          </article>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <span>SIDEB Select Shop — Vinyl & Cassette</span>
+      <span>수입, 한정판, 로컬 레이블 문의: hello@sideb.fm</span>
+    </footer>
+
+    <script src="assets/data/products.js"></script>
+    <script src="assets/scripts/main.js"></script>
+  </body>
+</html>

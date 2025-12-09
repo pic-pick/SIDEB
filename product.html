@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SIDEB Product Detail</title>
+    <link rel="stylesheet" href="assets/styles/main.css" />
+  </head>
+  <body>
+    <header>
+      <div class="navbar">
+        <div class="logo">SIDEB<span>shop</span></div>
+        <nav class="nav-links">
+          <a href="index.html">셀렉션으로</a>
+          <a href="#recommend">연관 상품</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="section product-hero">
+        <h1 id="detail-title">상품을 불러오는 중...</h1>
+        <p class="subtitle" id="detail-meta"></p>
+        <div class="tile">
+          <p id="detail-description"></p>
+          <div class="tag-list" id="detail-tags"></div>
+        </div>
+      </section>
+
+      <section class="section">
+        <h2>트랙 & 포맷 정보</h2>
+        <div class="detail-panel">
+          <div>
+            <strong>포맷 스펙</strong>
+            <p id="feature">-</p>
+            <p><strong>재생시간</strong> <span id="runtime">-</span></p>
+            <p><strong>무드</strong> <span id="mood">-</span></p>
+          </div>
+          <div>
+            <strong>추천 트랙</strong>
+            <ul id="detail-highlights"></ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="recommend">
+        <h2>함께 둘러보세요</h2>
+        <div id="recommendations" class="bento"></div>
+      </section>
+    </main>
+
+    <footer>
+      <span>SIDEB Select Shop — Vinyl & Cassette</span>
+      <span>레코드 커뮤니티: @sideb.fm</span>
+    </footer>
+
+    <script src="assets/data/products.js"></script>
+    <script src="assets/scripts/product.js"></script>
+  </body>
+</html>
